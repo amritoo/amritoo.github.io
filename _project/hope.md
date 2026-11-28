@@ -1,7 +1,14 @@
 ---
 title: "HOPE: HSTU Online Platform for Education"
-excerpt: "A MOOC platform that mirrors traditional academic roles, with features informed by a user survey.<br/><img src='/images/projects/hope.png'>"
+excerpt: "A MOOC platform that mirrors traditional academic roles, with features informed by a user survey."
 collection: project
+completed: 2022-11-01
+icon: /images/projects/hope.png
+github: https://github.com/amritoo/HOPE
+stack:
+  - "Vue.js"
+  - "Spring Boot"
+  - "MySQL"
 ---
 
 **Completion Date:** November 2022

@@ -1,7 +1,14 @@
 ---
 title: "Dextor: A Platform Independent Learning Application"
-excerpt: "A desktop e-learning platform designed to support education in post-pandemic Bangladesh.<br/><img src='/images/projects/dextor.png'>"
+excerpt: "A desktop e-learning platform designed to support education in post-pandemic Bangladesh."
 collection: project
+completed: 2022-05-02
+icon: /images/projects/dextor.png
+github: https://github.com/amritoo/Dextor
+stack:
+  - "Java"
+  - "JavaFX"
+  - "MySQL"
 ---
 
 **Completion Date:** May 2022

@@ -1,7 +1,14 @@
 ---
 title: "Deyal: Mission Board"
-excerpt: "A desktop platform for posting and managing contract work, with separate front-end and back-end applications.<br/><img src='/images/projects/deyal.png'>"
+excerpt: "A desktop platform for posting and managing contract work, with separate front-end and back-end applications."
 collection: project
+completed: 2021-09-01
+icon: /images/projects/deyal.png
+github: https://github.com/amritoo/deyal
+stack:
+  - "JavaFX"
+  - "Spring Boot"
+  - "MongoDB"
 ---
 
 **Completion Date:** September 2021

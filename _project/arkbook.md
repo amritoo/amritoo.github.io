@@ -1,7 +1,15 @@
 ---
 title: "ARKBook: University One Touch Away"
-excerpt: "An Android application for managing academic resources at HSTU, featuring role-based access and student utility tools.<br/><img src='/images/projects/arkbook.png'>"
+excerpt: "An Android application for managing academic resources at HSTU, featuring role-based access and student utility tools."
 collection: project
+completed: 2023-05-01
+icon: /images/projects/arkbook.png
+github: https://github.com/amritoo/ARKBook
+stack:
+  - "Java"
+  - "Android"
+  - "Firebase"
+  - "SQLite"
 ---
 
 **Completion Date:** May 2023

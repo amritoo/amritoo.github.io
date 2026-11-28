@@ -1,7 +1,13 @@
 ---
 title: "Word Search Engine"
-excerpt: "A command-line dictionary that retrieves word definitions and suggests corrections for misspelled queries.<br/><img src='/images/projects/word_search_engine.png'>"
+excerpt: "A command-line dictionary that retrieves word definitions and suggests corrections for misspelled queries."
 collection: project
+completed: 2019-06-01
+icon: /images/projects/word_search_engine.png
+github: https://github.com/amritoo/word-search-engine
+stack:
+  - "C"
+  - "Levenshtein"
 ---
 
 

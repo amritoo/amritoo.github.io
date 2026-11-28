@@ -1,7 +1,15 @@
 ---
 title: "ARKNews: Android-based News App for Fast and Ad-free Experience"
-excerpt: "An Android application that aggregates the latest headlines from multiple newspapers, with offline reading and history tracking.<br/><img src='/images/projects/arknews.png'>"
+excerpt: "An Android application that aggregates the latest headlines from multiple newspapers, with offline reading and history tracking."
 collection: project
+completed: 2022-04-01
+icon: /images/projects/arknews.png
+github: https://github.com/amritoo/ARKNews
+stack:
+  - "Java"
+  - "Android"
+  - "SQLite"
+  - "Room"
 ---
 
 **Completion Date:** April 2022

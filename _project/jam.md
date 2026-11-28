@@ -1,7 +1,15 @@
 ---
 title: "JAM: The Android-based Dual Purpose Messaging App"
-excerpt: "An Android messaging application that combines online messaging with offline Bluetooth communication.<br/><img src='/images/projects/jam.png'>"
+excerpt: "An Android messaging application that combines online messaging with offline Bluetooth communication."
 collection: project
+completed: 2020-10-01
+icon: /images/projects/jam.png
+github: https://github.com/amritoo/JAM
+stack:
+  - "Java"
+  - "Android"
+  - "Firebase"
+  - "Bluetooth"
 ---
 
 

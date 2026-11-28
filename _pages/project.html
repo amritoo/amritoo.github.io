@@ -7,8 +7,41 @@ author_profile: true
 
 {% include base_path %}
 
+{% assign projects = site.project | sort: "completed" | reverse %}
 
-{% for post in site.project %}
-  {% include archive-single.html %}
+<div class="project-grid">
+{% for post in projects %}
+  <article class="project-card" itemscope itemtype="http://schema.org/CreativeWork">
+    <div class="project-card__head">
+      {% if post.icon %}
+        <div class="project-card__icon">
+          <img src="{{ post.icon | prepend: base_path }}" alt="" loading="lazy">
+        </div>
+      {% endif %}
+      <div class="project-card__heading">
+        <h2 class="project-card__title" itemprop="headline">
+          <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
+        </h2>
+        {% if post.completed %}
+          <time class="project-card__year" datetime="{{ post.completed | date_to_xmlschema }}">{{ post.completed | date: "%Y" }}</time>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if post.excerpt %}
+      <p class="project-card__desc" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+
+    <div class="project-card__footer">
+      {% if post.stack %}
+        <ul class="project-card__stack">
+          {% for t in post.stack %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      {% endif %}
+      {% if post.github %}
+        <a class="project-card__gh" href="{{ post.github }}" aria-label="Source code on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+      {% endif %}
+    </div>
+  </article>
 {% endfor %}
-
+</div>

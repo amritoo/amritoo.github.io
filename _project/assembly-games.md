@@ -1,7 +1,14 @@
 ---
 title: "Games in Assembly Language"
-excerpt: "Command-line number- and letter-guessing games written in 8086 assembly language using emu8086.<br/><img src='/images/projects/assembly_games.png'>"
+excerpt: "Command-line number- and letter-guessing games written in 8086 assembly language using emu8086."
 collection: project
+completed: 2022-05-01
+icon: /images/projects/assembly_games.png
+github: https://github.com/amritoo/assembly-games
+stack:
+  - "Assembly"
+  - "8086"
+  - "emu8086"
 ---
 
 
