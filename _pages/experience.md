@@ -30,11 +30,12 @@ author_profile: true
 <div class="cv-entry" markdown="1">
 <div class="cv-entry-header">
   <img class="cv-entry-logo" src="{{ '/images/experience/hstu.png' | relative_url }}" alt="HSTU logo" loading="lazy">
-  <span class="cv-entry-title">Bachelor of Science (Engineering) in Computer Science and Engineering</span>
+  <span class="cv-entry-title">Bachelor of Science (Engineering)</span>
   <span class="cv-entry-date">Jan 2018 – Dec 2023</span>
 </div>
 <p class="cv-entry-org">Hajee Mohammad Danesh Science and Technology University (HSTU) · Dinajpur, Bangladesh</p>
 
+- **Major:** Computer Science and Engineering
 - **CGPA:** 3.719 out of 4.00
 - **Thesis:** A Study of Bengali to English Forward and Backward Machine Transliteration Approaches Using Context-Based Feature Selection and Encoding Techniques
 </div>
