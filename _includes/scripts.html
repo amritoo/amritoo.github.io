@@ -1,3 +1,25 @@
 <script src="{{ base_path }}/assets/js/main.min.js?v={{ site.time | date: '%s' }}"></script>
 
+<script>
+  // Name pronunciation button in the author sidebar (see author.name_audio / name_spoken in _config.yml)
+  (function () {
+    var btn = document.getElementById('author-pronounce');
+    if (!btn) return;
+    var audio = null;
+    btn.addEventListener('click', function () {
+      var src = btn.getAttribute('data-audio');
+      if (src) {
+        audio = audio || new Audio(src);
+        audio.currentTime = 0;
+        audio.play();
+      } else if ('speechSynthesis' in window) {
+        var u = new SpeechSynthesisUtterance(btn.getAttribute('data-text'));
+        u.rate = 0.85;
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(u);
+      }
+    });
+  })();
+</script>
+
 {% include analytics.html %}

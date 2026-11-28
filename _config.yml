@@ -23,8 +23,11 @@ repository               : "amritoo/amritoo.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Amrita Das (Amrito) Tipu"
-  pronouns         : "he/him" # example: "she/her"  
+  name             : "Amrita Das Tipu"
+  preferred_name   : "Amrito"
+  name_spoken      : "Amrito Das Tipu" # read aloud by the browser when no recording is set
+  name_audio       : # e.g. "/files/name-pronunciation.mp3" — your own recording, used instead of the browser voice
+  pronouns         : "he/him" # example: "he/him"
   bio              : "PhD Candidate, Deakin University | Lecturer (on study leave), DIU"
   location         : "Melbourne, Australia"
   employer         : "Deakin University"

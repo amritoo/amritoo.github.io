@@ -15,7 +15,17 @@
   </div>
 
   <div class="author__content">
-    <h3 class="author__name">{{ author.name }}</h3>
+    <h3 class="author__name">{{ author.name }}
+      {% if author.name_audio or author.name_spoken %}
+      <button type="button" class="author__pronounce" id="author-pronounce"
+        aria-label="Hear how to pronounce {{ author.name }}" title="Hear pronunciation"
+        {% if author.name_audio %}data-audio="{{ author.name_audio | prepend: base_path }}"{% endif %}
+        data-text="{{ author.name_spoken | default: author.name }}">
+        <i class="fas fa-volume-high" aria-hidden="true"></i>
+      </button>
+      {% endif %}
+    </h3>
+    {% if author.preferred_name %}<p class="author__preferred-name">Preferred name: {{ author.preferred_name }}</p>{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
@@ -158,7 +168,7 @@
       {% endif %}
       {% if author.zhihu %}
       <li><a href="https://www.zhihu.com/people/{{ author.zhihu }}"><i class="fab fa-fw fa-zhihu icon-pad-right" aria-hidden="true"></i>Zhihu</a></li>
-      {% endif %}      
+      {% endif %}
     </ul>
   </div>
 </div>
