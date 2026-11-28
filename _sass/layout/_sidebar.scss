@@ -181,6 +181,19 @@
   }
 }
 
+/* "View CV" button under the bio; outside the Follow dropdown so it stays visible on mobile */
+.author__cv {
+  margin: 0.6em 0 0;
+
+  @include breakpoint($large) {
+    margin: -10px 0 20px;
+  }
+
+  .btn {
+    margin-bottom: 0;
+  }
+}
+
 .author__urls-wrapper {
   position: relative;
   display: table-cell;

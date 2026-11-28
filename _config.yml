@@ -31,6 +31,7 @@ author:
   bio              : "PhD Candidate, Deakin University | Lecturer (on study leave), DIU"
   location         : "Melbourne, Australia"
   employer         : "Deakin University"
+  cv               : "https://drive.google.com/file/d/16c51U0ZxA2gUrgLmRHrYXzfm2UyYTUEG/view?usp=sharing" # sidebar "View CV" button; keep in sync with the CV tab in _data/navigation.yml
   uri              : "https://experts.deakin.edu.au/71410-amrito-tipu" # URL
   email            : "a.tipu@research.deakin.edu.au" # Email address
 

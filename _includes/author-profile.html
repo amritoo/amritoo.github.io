@@ -28,6 +28,7 @@
     {% if author.preferred_name %}<p class="author__preferred-name">Preferred name: {{ author.preferred_name }}</p>{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if author.cv %}<p class="author__cv"><a class="btn btn--small" href="{{ author.cv }}" target="_blank" rel="noopener"><i class="fas fa-file-lines icon-pad-right" aria-hidden="true"></i>View CV</a></p>{% endif %}
   </div>
 
   <div class="author__urls-wrapper">
