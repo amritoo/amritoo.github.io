@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page{% if page.collection == 'teaching' %} teaching-page{% elsif page.collection == 'project' %} teaching-page project-page{% endif %}" itemscope itemtype="http://schema.org/{% if page.collection == 'teaching' %}Course{% elsif page.collection == 'project' %}SoftwareSourceCode{% else %}CreativeWork{% endif %}">
+  <article class="page{% if page.collection == 'teaching' %} teaching-page{% elsif page.collection == 'project' %} teaching-page project-page{% elsif page.collection == 'publications' %} teaching-page publication-page{% endif %}" itemscope itemtype="http://schema.org/{% if page.collection == 'teaching' %}Course{% elsif page.collection == 'project' %}SoftwareSourceCode{% elsif page.collection == 'publications' %}ScholarlyArticle{% else %}CreativeWork{% endif %}">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
@@ -42,6 +42,9 @@ layout: default
                 {% if page.subtitle %}<p class="project-page__subtitle">{{ page.subtitle }}</p>{% endif %}
               </div>
             </div>
+          {% elsif page.collection == 'publications' %}
+            <a class="teaching-page__back" href="{{ base_path }}/publications/"><i class="fas fa-arrow-left" aria-hidden="true"></i> All publications</a>
+            <h1 class="page__title" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</h1>
           {% elsif page.title %}<h1 class="page__title{% if page.hide_title %} visually-hidden{% endif %}" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
@@ -77,6 +80,26 @@ layout: default
               {% for t in page.stack %}<li>{{ t }}</li>{% endfor %}
             </ul>
           {% endif %}
+        {% elsif page.collection == 'publications' %}
+          {% assign pub_cat = site.publication_category[page.category] %}
+          {% if page.authors %}
+            <p class="publication-page__authors" itemprop="author">{{ page.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+          {% endif %}
+          {% if page.venue %}
+            <p class="publication-page__venue" itemprop="isPartOf">{{ page.venue }}</p>
+          {% endif %}
+          <p class="teaching-page__meta">
+            {% if pub_cat %}<span><i class="fas fa-fw fa-bookmark" aria-hidden="true"></i> {{ pub_cat.singular | default: pub_cat.title }}</span>{% endif %}
+            {% if page.date %}<span><i class="fas fa-fw fa-calendar" aria-hidden="true"></i> Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></span>{% endif %}
+          </p>
+          {% if page.paperurl or page.bibtexurl or page.slidesurl or page.link %}
+            <p class="pub-entry__links publication-page__links">
+              {% if page.paperurl %}<a class="pub-btn" href="{{ page.paperurl }}" itemprop="url"><i class="fa fa-file-pdf" aria-hidden="true"></i> Paper</a>{% endif %}
+              {% if page.bibtexurl %}<a class="pub-btn" href="{{ page.bibtexurl }}"><i class="fa fa-quote-left" aria-hidden="true"></i> BibTeX</a>{% endif %}
+              {% if page.slidesurl %}<a class="pub-btn" href="{{ page.slidesurl }}"><i class="fa fa-person-chalkboard" aria-hidden="true"></i> Slides</a>{% endif %}
+              {% if page.link %}<a class="pub-btn" href="{{ page.link }}"><i class="fa fa-arrow-up-right-from-square" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a>{% endif %}
+            </p>
+          {% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -88,7 +111,15 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
-        {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
+        {% if page.collection == 'publications' %}
+          {% if page.citation %}
+            <h2>How to Cite</h2>
+            <div class="publication-page__citation">
+              <p itemprop="citation">{{ page.citation }}</p>
+              {% if page.bibtexurl %}<a class="pub-btn" href="{{ page.bibtexurl }}"><i class="fa fa-download" aria-hidden="true"></i> Download BibTeX</a>{% endif %}
+            </div>
+          {% endif %}
+        {% elsif page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% elsif page.citation and page.paperurl and page.slidesurl %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a></p>
@@ -114,7 +145,7 @@ layout: default
           <p style="font-size: smaller"><a href="{{ page.bibtexurl }}">Download Bibtex</a></p>
         {% endif %}
 
-        {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
+        {% if page.link and page.collection != 'publications' %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
 
       <footer class="page__meta">

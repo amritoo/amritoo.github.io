@@ -38,6 +38,29 @@
   {% endfor %}
 {% endif %}
 
+{% comment %}
+  Publication pages follow the Publications page order:
+  category order from _config.yml, newest first within each category.
+{% endcomment %}
+{% if page.collection == 'publications' %}
+  {% assign pub_list = "" | split: "" %}
+  {% for category in site.publication_category %}
+    {% for p in site.publications reversed %}
+      {% if p.category == category[0] %}{% assign pub_list = pub_list | push: p %}{% endif %}
+    {% endfor %}
+  {% endfor %}
+  {% assign prev_doc = nil %}
+  {% assign next_doc = nil %}
+  {% for c in pub_list %}
+    {% if c.url == page.url %}
+      {% assign i_prev = forloop.index0 | minus: 1 %}
+      {% if i_prev >= 0 %}{% assign prev_doc = pub_list[i_prev] %}{% endif %}
+      {% assign next_doc = pub_list[forloop.index] %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
 {% if prev_doc or next_doc %}
   <nav class="pagination">
     {% if prev_doc %}

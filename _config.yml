@@ -93,14 +93,19 @@ author:
 publication_category:
   books:
     title: 'Books'
+    singular: 'Book'
   manuscripts:
     title: 'Journal Articles'    
+    singular: 'Journal Article'
   conferences:
     title: 'Conference Papers'
+    singular: 'Conference Paper'
   chapters:
     title: 'Book Chapters'
+    singular: 'Book Chapter'
   inpress:
     title: 'In-Press'
+    singular: 'In Press'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"

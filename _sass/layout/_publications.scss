@@ -110,3 +110,76 @@ h2.pub-section {
     background-color: var(--global-base-color);
   }
 }
+
+/* ==========================================================================
+   PUBLICATION DETAIL PAGES (single layout, collection: publications)
+   Reuses the .teaching-page header and section styles in _teaching.scss.
+   ========================================================================== */
+
+.publication-page.teaching-page {
+
+  .page__title {
+    margin-bottom: 0.5em;
+    line-height: 1.3;
+  }
+
+  .publication-page__authors {
+    margin: 0 0 0.25em;
+    font-size: 0.95em;
+
+    strong {
+      color: var(--global-heading-color);
+    }
+  }
+
+  .publication-page__venue {
+    margin: 0 0 0.6em;
+    font-size: 0.9em;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
+
+  .publication-page__links {
+    margin: 0 0 1.5em !important;
+
+    .pub-btn {
+      font-size: 0.8em;
+      padding: 0.25em 0.9em;
+    }
+  }
+
+  .page__content {
+
+    /* Abstract reads as justified body text */
+    > p {
+      text-align: justify;
+      hyphens: auto;
+    }
+
+    /* Citation in a card, like the syllabus and project cards */
+    .publication-page__citation {
+      padding: 1em 1.2em;
+      background-color: var(--global-bg-color);
+      border: 1px solid var(--global-border-color);
+      border-left: 4px solid var(--global-base-color);
+      border-radius: 10px;
+
+      p {
+        margin: 0 0 0.85em;
+        font-size: 0.85em;
+        line-height: 1.6;
+        text-align: left;
+        color: var(--global-text-color);
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+
+      .pub-btn {
+        font-size: 0.75em;
+      }
+    }
+  }
+}
