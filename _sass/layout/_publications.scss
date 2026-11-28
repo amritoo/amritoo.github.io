@@ -1,0 +1,112 @@
+/* ==========================================================================
+   PUBLICATIONS LIST (used on the Publications page)
+   ========================================================================== */
+
+/* Category heading, e.g. "Book Chapters" — mirrors .cv-section */
+h2.pub-section {
+  margin: 2.5em 0 1em;
+  padding: 0 0 0.4em 0.65em;
+  font-size: $type-size-3;
+  border-bottom: 2px solid var(--global-border-color);
+  border-left: 4px solid var(--global-base-color);
+  line-height: 1.2;
+}
+
+.pub-entry {
+  padding: 1.25em 0;
+
+  /* Faint divider between entries in the same category */
+  + .pub-entry {
+    border-top: 1px solid var(--global-border-color);
+  }
+
+  h2.pub-section + & {
+    padding-top: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+/* Title + year on one row */
+.pub-entry__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25em 1em;
+}
+
+.pub-entry__title {
+  margin: 0;
+  font-size: 1.1em;
+  line-height: 1.35;
+
+  a {
+    color: var(--global-heading-color);
+    text-decoration: none;
+
+    &:hover {
+      color: var(--global-link-color);
+      text-decoration: underline;
+    }
+  }
+}
+
+.pub-entry__year {
+  flex-shrink: 0;
+  font-size: 0.9em;
+  font-weight: 700;
+  color: var(--global-text-color-light);
+}
+
+.pub-entry__authors {
+  margin-top: 0.3em !important;
+  font-size: 0.9em;
+
+  strong {
+    color: var(--global-heading-color);
+  }
+}
+
+.pub-entry__venue {
+  font-size: 0.9em;
+  font-style: italic;
+  color: var(--global-text-color-light);
+}
+
+.pub-entry__excerpt {
+  margin-top: 0.5em !important;
+  font-size: 0.875em;
+  line-height: 1.55;
+  color: var(--global-text-color-light);
+}
+
+/* Small outlined link buttons */
+.pub-entry__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-top: 0.75em !important;
+}
+
+.pub-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.2em 0.75em;
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--global-base-color) !important;
+  text-decoration: none !important;
+  border: 1px solid var(--global-base-color);
+  border-radius: 999px;
+  transition: background-color 0.15s, color 0.15s;
+
+  &:hover,
+  &:focus-visible {
+    color: #fff !important;
+    background-color: var(--global-base-color);
+  }
+}

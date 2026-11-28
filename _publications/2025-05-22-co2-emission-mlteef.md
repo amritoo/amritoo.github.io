@@ -5,6 +5,7 @@ category: chapters
 permalink: /publication/2025-05-22-co2-emission-mlteef
 excerpt: 'This chapter introduces FIDP, a filter and imputation-based processing method for constructing and preprocessing a CO<sub>2</sub> emissions dataset, and proposes an ensemble model that forecasts emissions with an R<sup>2</sup> score of 97.92% under cross-validation.'
 date: 2025-05-22
+authors: '**A. D. Tipu**, P. Roy, M. P. Uddin, M. Hasan'
 venue: 'Machine Learning Technologies on Energy Economics and Finance: Energy and Sustainable Analytics, Volume 2 (Springer)'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-95099-5_5'
 bibtexurl: '/files/bibtex/2025-05-22-co2-emission-mlteef.bib'

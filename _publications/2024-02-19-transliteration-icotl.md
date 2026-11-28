@@ -5,6 +5,7 @@ category: conferences
 permalink: /publication/2024-02-19-transliteration-icotl
 excerpt: 'This study uses binary encoding and a random forest classifier to show that incorporating contextual transliteration units significantly improves Bengali-English transliteration accuracy to 81.04% on Dakshina and NEWS 2018 datasets.'
 date: 2024-02-19
+authors: 'M. Fahad, **A. D. Tipu**, A. K. Mandal, B. Chakraborty'
 venue: '2023 1st International Conference on Optimization Techniques for Learning (ICOTL)'
 paperurl: 'https://ieeexplore.ieee.org/document/10435050'
 slidesurl: '/files/slide/2024-02-19-transliteration-icotl.pdf'

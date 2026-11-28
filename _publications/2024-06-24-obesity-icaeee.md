@@ -5,6 +5,7 @@ category: conferences
 permalink: /publication/2024-06-24-obesity-icaeee
 excerpt: 'This study employs advanced machine learning, including a novel stacking ensemble with SMOTE-ENN and SHAP-based explainability, to achieve 99.58% accuracy and AUC 1.0 in early-stage obesity prediction by identifying key risk factors.'
 date: 2024-06-24
+authors: 'P. Roy, **A. D. Tipu**'
 venue: '2024 3rd International Conference on Advancement in Electrical and Electronic Engineering (ICAEEE)'
 paperurl: 'https://ieeexplore.ieee.org/document/10561666'
 slidesurl: '/files/slide/2024-06-24-obesity-icaeee.pdf'

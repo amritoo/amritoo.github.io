@@ -5,6 +5,7 @@ category: chapters
 permalink: /publication/2025-05-13-co2-influence-mlteef
 excerpt: 'This chapter proposes a hybrid Multi-Recurrent Fusion (MRF) model combining GRU, LSTM, and Bi-LSTM to analyze the relationship between CO<sub>2</sub> emissions and GDP per capita, achieving an R<sup>2</sup> score of 83.31% and using SHAP and ELI5 to explain the drivers of sustainable economic growth.'
 date: 2025-05-13
+authors: 'P. Roy, **A. D. Tipu**, M. Hasan, M. P. Uddin'
 venue: 'Machine Learning Technologies on Energy Economics and Finance: Energy and Sustainable Analytics, Volume 1 (Springer)'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-94862-6_7'
 bibtexurl: '/files/bibtex/2025-05-13-co2-influence-mlteef.bib'

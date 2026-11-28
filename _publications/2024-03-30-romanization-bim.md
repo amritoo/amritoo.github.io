@@ -5,6 +5,7 @@ category: conferences
 permalink: /publication/2024-03-30-romanization-bim
 excerpt: 'This study proposes an efficient binary coding feature representation for Bengali-English transliteration, outperforming traditional one-hot encoding in accuracy, memory usage, and training time using SVM and random forest on the Dakshina and NEWS 2018 datasets.'
 date: 2024-03-30
+authors: '**A. D. Tipu**, M. Fahad, A. K. Mandal'
 venue: 'Proceedings of the 2nd International Conference on Big Data, IoT and Machine Learning'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-981-99-8937-9_41'
 slidesurl: '/files/slide/2024-03-30-romanization-bim.pdf'

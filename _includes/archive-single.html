@@ -12,6 +12,40 @@
   {% assign title = post.title %}
 {% endif %}
 
+{% if post.collection == 'publications' and include.type != "grid" %}
+<div class="list__item pub-entry">
+  <article class="archive__item" itemscope itemtype="http://schema.org/ScholarlyArticle">
+    <div class="pub-entry__header">
+      <h3 class="pub-entry__title" itemprop="headline">
+        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
+      </h3>
+      {% if post.date %}
+        <time class="pub-entry__year" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y" }}</time>
+      {% endif %}
+    </div>
+
+    {% if post.authors %}
+      <p class="pub-entry__authors" itemprop="author">{{ post.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+
+    {% if post.venue %}
+      <p class="pub-entry__venue">{{ post.venue }}</p>
+    {% endif %}
+
+    {% if post.excerpt %}
+      <p class="pub-entry__excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+
+    {% if post.paperurl or post.bibtexurl or post.slidesurl %}
+      <p class="pub-entry__links">
+        {% if post.paperurl %}<a class="pub-btn" href="{{ post.paperurl }}"><i class="fa fa-file-pdf" aria-hidden="true"></i> Paper</a>{% endif %}
+        {% if post.bibtexurl %}<a class="pub-btn" href="{{ post.bibtexurl }}"><i class="fa fa-quote-left" aria-hidden="true"></i> BibTeX</a>{% endif %}
+        {% if post.slidesurl %}<a class="pub-btn" href="{{ post.slidesurl }}"><i class="fa fa-person-chalkboard" aria-hidden="true"></i> Slides</a>{% endif %}
+      </p>
+    {% endif %}
+  </article>
+</div>
+{% else %}
 <div class="{{ include.type | default: "list" }}__item">
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
     {% if include.type == "grid" and teaser %}
@@ -52,33 +86,14 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if post.citation and post.paperurl and post.slidesurl and post.bibtexurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
-    {% elsif post.citation and post.paperurl and post.slidesurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.citation and post.paperurl and post.bibtexurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
-    {% elsif post.citation and post.paperurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.paperurl }}">Download Paper</a></p>
-    {% elsif post.citation and post.slidesurl and post.bibtexurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.slidesurl }}">Download Slides</a> | <a href="{{ post.bibtexurl}}">Download Bibtex</a></p>
-    {% elsif post.citation and post.slidesurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.citation and post.bibtexurl %}
-      <p>Recommended citation: {{ post.citation }}<br /><a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
-    {% elsif post.citation %}
-      <p>Recommended citation: {{ post.citation }}</p>
-    {% elsif post.paperurl and post.bibtexurl %}
-      <p><a href=" {{ post.paperurl }} ">Download Paper</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
-    {% elsif post.paperurl %}
-      <p><a href=" {{ post.paperurl }} ">Download Paper</a></p>
-    {% elsif post.slidesurl and post.bibtexurl %}
-      <p><a href="{{ post.slidesurl }}">Download Slides</a> | <a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
-    {% elsif post.slidesurl %}
-      <p><a href="{{ post.slidesurl }}">Download Slides</a></p>
-    {% elsif post.bibtexurl %}
-      <p><a href="{{ post.bibtexurl }}">Download Bibtex</a></p>
+    {% assign links = "" | split: "" %}
+    {% if post.paperurl %}{% capture l %}<a href="{{ post.paperurl }}">Download Paper</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+    {% if post.slidesurl %}{% capture l %}<a href="{{ post.slidesurl }}">Download Slides</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+    {% if post.bibtexurl %}{% capture l %}<a href="{{ post.bibtexurl }}">Download Bibtex</a>{% endcapture %}{% assign links = links | push: l %}{% endif %}
+    {% if links.size > 0 %}
+      <p>{{ links | join: " | " }}</p>
     {% endif %}
 
   </article>
 </div>
+{% endif %}
