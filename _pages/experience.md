@@ -4,17 +4,45 @@ title: "Experience"
 author_profile: true
 ---
 
-<!-- This page lists all my professional, extracurricular and volunteering experiences. -->
+<!-- This page lists my education and all my professional, extracurricular and volunteering experiences.
+     Styles for .cv-section / .cv-entry-* live in _sass/layout/_cv-entries.scss. -->
 
-Professional Experience
-======
+## Education
+{: .cv-section}
 
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Lecturer</b></span>
-  <span><i>May 2024 - Present</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Doctor of Philosophy (PhD)</span>
+  <span class="cv-entry-date">September 2025 - Present</span>
 </div>
-<p>Department of Computer Science and Engineering, Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
-------
+<p class="cv-entry-org">School of Information Technology, Deakin University, Melbourne Burwood Campus, Victoria-3125, Australia</p>
+
+- **Research Topic:** Neuro-Symbolic AI for Physiological Signal Analysis
+- **Commencement:** September 18, 2025
+- **Confirmation of Candidature:** Completed on June 18, 2026
+
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Bachelor of Science (Engineering)</span>
+  <span class="cv-entry-date">January 2018 - December 2023</span>
+</div>
+<p class="cv-entry-org">Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
+
+- **Major:** Computer Science and Engineering
+- **Thesis Title:** A Study of Bengali to English Forward and Backward Machine Transliteration Approaches Using Context-Based Feature Selection and Encoding Techniques
+- **Academic Year:** 2018 - 2021
+- **Total Credits:** 154.75
+- **Result Publication Date:** November 29, 2023
+
+The publication of results was delayed owing to the COVID-19 pandemic; the degree was conferred on December 19, 2023.
+
+
+## Professional Experience
+{: .cv-section}
+
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Lecturer</span>
+  <span class="cv-entry-date">May 2024 - Present</span>
+</div>
+<p class="cv-entry-org">Department of Computer Science and Engineering, Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
 
 *On study leave since July 20, 2025, to pursue a PhD at Deakin University.*
 
@@ -25,13 +53,11 @@ Professional Experience
 
 **Courses Taught:** A complete list of courses is available on the [Teaching](/teaching/) page.
 
-
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Research Assistant</b></span>
-  <span><i>July 2020 - June 2021</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Research Assistant</span>
+  <span class="cv-entry-date">July 2020 - June 2021</span>
 </div>
-<p>Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
-------
+<p class="cv-entry-org">Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
 
 During the COVID-19 pandemic, I worked on a research project led by Dr. Md. Arshad Ali to develop an IoT-based biometric attendance system. Under his supervision, our team designed and built the system end to end.
 - Worked with Raspberry Pi single-board computers and fingerprint sensors for biometric data acquisition.
@@ -42,15 +68,14 @@ During the COVID-19 pandemic, I worked on a research project led by Dr. Md. Arsh
 The project provided hands-on exposure to the complete system development lifecycle and strengthened my interest in building solutions to real-world problems, which informed my subsequent team projects during my undergraduate studies.
 
 
-Other Experience
-======
+## Other Experience
+{: .cv-section}
 
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Batch Counselor</b></span>
-  <span><i>May 2024 - July 2025</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Batch Counselor</span>
+  <span class="cv-entry-date">May 2024 - July 2025</span>
 </div>
-<p>Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
-------
+<p class="cv-entry-org">Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
 
 As a batch counselor, I coordinated an undergraduate student cohort. My responsibilities included:
 - Facilitating timely and effective communication between students and faculty.
@@ -59,12 +84,11 @@ As a batch counselor, I coordinated an undergraduate student cohort. My responsi
 
 This role offered close insight into students' learning needs and supported effective classroom management. It also strengthened my ability to balance administrative duties with academic mentorship.
 
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Advisor</b></span>
-  <span><i>December 2024 - June 2025</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Advisor</span>
+  <span class="cv-entry-date">December 2024 - June 2025</span>
 </div>
-<p>Cyber Security Club, Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
-------
+<p class="cv-entry-org">Cyber Security Club, Dhaka International University (DIU), Satarkul, Badda, Dhaka-1212, Bangladesh</p>
 
 I served as an advisor to the Cyber Security Club at DIU. My responsibilities included:
 - Guiding students in organizing workshops to promote cybersecurity awareness.
@@ -72,12 +96,11 @@ I served as an advisor to the Cyber Security Club at DIU. My responsibilities in
 
 This role allowed me to mentor students beyond the classroom and to support their development as both learners and future professionals.
 
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Mentor</b></span>
-  <span><i>October 2023 - March 2024</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Mentor</span>
+  <span class="cv-entry-date">October 2023 - March 2024</span>
 </div>
-<p>HSTU Machine Learning Enthusiasts, Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
-------
+<p class="cv-entry-org">HSTU Machine Learning Enthusiasts, Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
 
 As a founding member of this club, I helped establish its mission of fostering interest in machine learning among students.
 - Organized and delivered introductory machine learning workshops for junior students.
@@ -86,12 +109,11 @@ As a founding member of this club, I helped establish its mission of fostering i
 
 This experience strengthened my teaching and mentoring skills and deepened my appreciation of how emerging technologies can benefit both local and global communities.
 
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Executive Member</b></span>
-  <span><i>February 2019 - March 2022</i></span>
+<div class="cv-entry-header">
+  <span class="cv-entry-title">Executive Member</span>
+  <span class="cv-entry-date">February 2019 - March 2022</span>
 </div>
-<p>Programmers' Arena (PA), Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
-------
+<p class="cv-entry-org">Programmers' Arena (PA), Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
 
 I joined Programmers' Arena as a general member early in my undergraduate studies and held executive positions from 2019 onward. The club sharpened my problem-solving skills and connected me with a community of like-minded peers.
 
@@ -100,32 +122,3 @@ I joined Programmers' Arena as a general member early in my undergraduate studie
 - Represented the university at one National Collegiate Programming Contest (NCPC) and two Inter-University Programming Contests (IUPCs).
 - Organized intra-university programming contests, including event logistics and execution.
 - Mentored new members in contest preparation and problem-solving.
-
-Education
-======
-
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Doctor of Philosophy (PhD)</b></span>
-  <span><i>September 2025 - Present</i></span>
-</div>
-<p>School of Information Technology, Deakin University, Melbourne Burwood Campus, Victoria-3125, Australia</p>
-------
-
-- **Research Topic:** Neuro-Symbolic AI for Physiological Signal Analysis
-- **Commencement:** September 18, 2025
-- **Confirmation of Candidature:** Completed on June 18, 2026
-
-<div style="display: flex; justify-content: space-between;">
-  <span style="font-size:20px"><b>Bachelor of Science (Engineering)</b></span>
-  <span><i>January 2018 - December 2023</i></span>
-</div>
-<p>Hajee Mohammad Danesh Science and Technology University (HSTU), Dinajpur-5200, Bangladesh</p>
-------
-
-- **Major:** Computer Science and Engineering
-- **Thesis Title:** A Study of Bengali to English Forward and Backward Machine Transliteration Approaches Using Context-Based Feature Selection and Encoding Techniques
-- **Academic Year:** 2018 - 2021
-- **Total Credits:** 154.75
-- **Result Publication Date:** November 29, 2023
-
-The publication of results was delayed owing to the COVID-19 pandemic; the degree was conferred on December 19, 2023.

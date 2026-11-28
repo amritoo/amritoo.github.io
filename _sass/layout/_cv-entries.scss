@@ -1,0 +1,54 @@
+/* ==========================================================================
+   CV-STYLE SECTIONS AND ENTRIES (used on the Experience page)
+   ========================================================================== */
+
+.page__content {
+
+  /* Section heading, e.g. "Education", "Professional Experience" */
+  h2.cv-section {
+    margin: 2.75em 0 1em;
+    padding: 0 0 0.4em 0.65em;
+    font-size: $type-size-3;
+    border-bottom: 2px solid var(--global-border-color);
+    border-left: 4px solid var(--global-base-color);
+    line-height: 1.2;
+
+    &:first-child {
+      margin-top: 0.5em;
+    }
+  }
+
+  /* One entry: title + date on a row, organisation underneath */
+  .cv-entry-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.15em 1em;
+    margin-top: 2em;
+  }
+
+  /* No extra gap for the first entry directly under a section heading */
+  h2.cv-section + .cv-entry-header {
+    margin-top: 0;
+  }
+
+  .cv-entry-title {
+    font-size: $type-size-4;
+    font-weight: 700;
+    color: var(--global-heading-color);
+  }
+
+  .cv-entry-date {
+    font-size: 0.9em;
+    font-style: italic;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
+  }
+
+  p.cv-entry-org {
+    margin: 0.2em 0 0.8em;
+    font-size: 0.9em;
+    color: var(--global-text-color-light);
+  }
+}
