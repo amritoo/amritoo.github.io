@@ -2,7 +2,7 @@
 title: "Software Engineering (0613-303)"
 collection: teaching
 short_title: "Software Engineering"
-codes: ["0613-303"]
+theory: "0613-303"
 semesters: ["Spring 2025"]
 excerpt: "An outcome-based course on systems analysis, project management, modeling and modern software engineering practice."
 type: "Undergraduate course"
@@ -12,12 +12,12 @@ date: 2025-01-01
 location: "Dhaka, Bangladesh"
 ---
 
-**Semesters Taught:** Spring 2025
+## Course Overview
 
 This course was taught following the principles of Outcome-Based Education (OBE), emphasizing the development of practical skills and critical thinking aligned with industry-relevant competencies. Students were introduced to the fundamentals of systems analysis and design, including the software development lifecycle, project management, system modeling, and software engineering practices. The course bridged theoretical knowledge with real-world application, preparing students to understand, design, and evaluate software systems in a business context.
 
-Syllabus Overview
-======
+## Syllabus Overview
+
 - **Overview:** Introduction to Systems Analysis and Design, Explanation of the System Activities, Introduction to Systems Development and Business Context of Systems Development.
 - **Systems Development and Project Management:** Systems Development Methodologies, Models, Tools and Techniques for Developing Quality Software, Project Management in the Context of Systems Development.
 - **Systems Analysis Activities:** Define, Prioritize, and Evaluate the Requirements of An Information System, Build General and Detailed Models, Specify the System Requirements.

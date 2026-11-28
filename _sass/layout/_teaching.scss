@@ -13,7 +13,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5em;
+  gap: 0.35em 0.9em;
   margin-top: 0.3em;
   font-size: 0.75em;
   font-weight: 700;
@@ -21,12 +21,130 @@
   color: var(--global-text-color-light);
 }
 
-/* Small filled badge marking courses with a lab component */
-.teaching-card__lab {
+/* One course code followed by its Theory / Lab badge */
+.teaching-card__code {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  white-space: nowrap;
+}
+
+/* Small outlined "Theory" / "Lab" badge */
+.teaching-card__badge {
   padding: 0 0.5em;
   font-size: 0.9em;
   line-height: 1.6;
-  color: #fff;
-  background-color: var(--global-base-color);
+  color: var(--global-base-color);
+  border: 1px solid var(--global-base-color);
   border-radius: 4px;
+}
+
+/* ==========================================================================
+   COURSE DETAIL PAGES (single layout, collection: teaching)
+   Header mirrors the teaching cards; sections mirror the Experience page.
+   ========================================================================== */
+
+.teaching-page {
+
+  .teaching-page__back {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    margin-bottom: 0.75em;
+    font-size: 0.8em;
+    font-weight: 600;
+    color: var(--global-text-color-light);
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-link-color);
+    }
+  }
+
+  .page__title {
+    margin-bottom: 0.25em;
+  }
+
+  .teaching-page__codes {
+    margin: 0 0 0.6em;
+    font-size: 0.85em;
+  }
+
+  .teaching-page__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em 1.25em;
+    margin: 0 0 0.75em;
+    font-size: 0.85em;
+    color: var(--global-text-color-light);
+
+    i {
+      color: var(--global-base-color);
+    }
+  }
+
+  .teaching-page__semesters {
+    margin-bottom: 1.5em;
+
+    li {
+      font-size: 0.75em;
+    }
+  }
+
+  .page__content {
+
+    /* Section heading, same treatment as .cv-section on the Experience page */
+    h2 {
+      margin: 2.25em 0 1em;
+      padding: 0 0 0.4em 0.65em;
+      font-size: $type-size-4;
+      line-height: 1.2;
+      border-bottom: 2px solid var(--global-border-color);
+      border-left: 4px solid var(--global-base-color);
+
+      &:first-child {
+        margin-top: 0.5em;
+      }
+    }
+
+    p {
+      line-height: 1.7;
+    }
+
+    /* Syllabus topics as a grid of small cards, like the project cards */
+    h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1em;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+
+      li {
+        margin: 0;
+        padding: 0.9em 1em;
+        font-size: 0.85em;
+        line-height: 1.55;
+        color: var(--global-text-color-light);
+        background-color: var(--global-bg-color);
+        border: 1px solid var(--global-border-color);
+        border-radius: 10px;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+        &:hover {
+          border-color: var(--global-base-color);
+          box-shadow: var(--global-shadow);
+        }
+
+        /* "**Topic:**" becomes the card title */
+        > strong:first-child {
+          display: block;
+          margin-bottom: 0.35em;
+          font-size: 1.05em;
+          color: var(--global-heading-color);
+        }
+      }
+    }
+  }
 }

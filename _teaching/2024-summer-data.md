@@ -2,7 +2,7 @@
 title: "Data and Telecommunication (EEE-301)"
 collection: teaching
 short_title: "Data and Telecommunication"
-codes: ["EEE-301"]
+theory: "EEE-301"
 semesters: ["Summer 2024"]
 excerpt: "Transmission fundamentals, encoding, multiplexing, data link control and switching networks."
 type: "Undergraduate course"
@@ -12,12 +12,12 @@ date: 2024-05-02
 location: "Dhaka, Bangladesh"
 ---
 
-**Semesters Taught:** Summer 2024
+## Course Overview
 
 This course introduced students to the foundational principles of data communication and networking. It covered essential topics ranging from transmission fundamentals to protocols, media, and switching techniques. Emphasis was placed on understanding how data is transmitted and encoded across different media, the structure and behavior of communication networks, and the protocols that enable reliable data exchange. The course also offered an introduction to the telecommunications infrastructure, including the public telephone system.
 
-Syllabus Overview
-======
+## Syllabus Overview
+
 - **Introduction:** Communication model, data communication tasks, data communication network, standards and organizations, introduction to OSI and TCP/IP models.
 - **Data Transmission Basics:** Analog and digital data, spectrum and bandwidth, transmission impairments, data rate and channel capacity.
 - **Transmission Media:** Characteristics and applications of twisted pairs, coaxial cables and optical fibers, terrestrial and Satellite microwaves, Radio waves, VSAT.
