@@ -1,6 +1,7 @@
 ---
 permalink: /experience/
 title: "Experience"
+hide_title: true
 author_profile: true
 ---
 
@@ -68,7 +69,7 @@ During the COVID-19 pandemic, I worked on a research project led by Dr. Md. Arsh
 The project provided hands-on exposure to the complete system development lifecycle and strengthened my interest in building solutions to real-world problems, which informed my subsequent team projects during my undergraduate studies.
 
 
-## Other Experience
+## Leadership & Service
 {: .cv-section}
 
 <div class="cv-entry-header">
