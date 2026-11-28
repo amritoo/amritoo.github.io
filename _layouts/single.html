@@ -17,7 +17,7 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page{% if page.collection == 'teaching' %} teaching-page{% endif %}" itemscope itemtype="http://schema.org/{% if page.collection == 'teaching' %}Course{% else %}CreativeWork{% endif %}">
+  <article class="page{% if page.collection == 'teaching' %} teaching-page{% elsif page.collection == 'project' %} teaching-page project-page{% endif %}" itemscope itemtype="http://schema.org/{% if page.collection == 'teaching' %}Course{% elsif page.collection == 'project' %}SoftwareSourceCode{% else %}CreativeWork{% endif %}">
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
@@ -29,6 +29,19 @@ layout: default
           {% if page.collection == 'teaching' %}
             <a class="teaching-page__back" href="{{ base_path }}/teaching/"><i class="fas fa-arrow-left" aria-hidden="true"></i> All courses</a>
             <h1 class="page__title" itemprop="headline">{{ page.short_title | default: page.title }}</h1>
+          {% elsif page.collection == 'project' %}
+            <a class="teaching-page__back" href="{{ base_path }}/project/"><i class="fas fa-arrow-left" aria-hidden="true"></i> All projects</a>
+            <div class="project-page__head">
+              {% if page.icon %}
+                <div class="project-card__icon project-page__icon">
+                  <img src="{{ page.icon | prepend: base_path }}" alt="" loading="lazy">
+                </div>
+              {% endif %}
+              <div class="project-page__heading">
+                <h1 class="page__title" itemprop="name">{{ page.short_title | default: page.title }}</h1>
+                {% if page.subtitle %}<p class="project-page__subtitle">{{ page.subtitle }}</p>{% endif %}
+              </div>
+            </div>
           {% elsif page.title %}<h1 class="page__title{% if page.hide_title %} visually-hidden{% endif %}" itemprop="headline">{{ page.title | markdownify | remove: "<p>" | remove: "</p>" }}</h1>{% endif %}
           {% if page.read_time %}
             <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
@@ -52,6 +65,16 @@ layout: default
           {% if page.semesters %}
             <ul class="project-card__stack teaching-page__semesters" aria-label="Semesters taught">
               {% for s in page.semesters %}<li>{{ s }}</li>{% endfor %}
+            </ul>
+          {% endif %}
+        {% elsif page.collection == 'project' %}
+          <p class="teaching-page__meta">
+            {% if page.completed %}<span><i class="fas fa-fw fa-calendar-check" aria-hidden="true"></i> Completed <time itemprop="dateCreated" datetime="{{ page.completed | date_to_xmlschema }}">{{ page.completed | date: "%B %Y" }}</time></span>{% endif %}
+            {% if page.github %}<span><i class="fab fa-fw fa-github" aria-hidden="true"></i> <a href="{{ page.github }}" itemprop="codeRepository">Source code</a></span>{% endif %}
+          </p>
+          {% if page.stack %}
+            <ul class="project-card__stack teaching-page__semesters" aria-label="Main technologies">
+              {% for t in page.stack %}<li>{{ t }}</li>{% endfor %}
             </ul>
           {% endif %}
         {% elsif page.venue and page.date %}

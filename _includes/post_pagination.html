@@ -21,6 +21,23 @@
   {% endfor %}
 {% endif %}
 
+{% comment %}
+  Project pages follow the Project page grid order (newest first).
+{% endcomment %}
+{% if page.collection == 'project' %}
+  {% assign project_list = site.project | sort: "completed" | reverse %}
+  {% assign prev_doc = nil %}
+  {% assign next_doc = nil %}
+  {% for c in project_list %}
+    {% if c.url == page.url %}
+      {% assign i_prev = forloop.index0 | minus: 1 %}
+      {% if i_prev >= 0 %}{% assign prev_doc = project_list[i_prev] %}{% endif %}
+      {% assign next_doc = project_list[forloop.index] %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
 {% if prev_doc or next_doc %}
   <nav class="pagination">
     {% if prev_doc %}
