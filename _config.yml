@@ -26,7 +26,7 @@ author:
   name             : "Amrita Das Tipu"
   preferred_name   : "Amrito"
   name_spoken      : "Amrito Das Tipu" # read aloud by the browser when no recording is set
-  name_audio       : # e.g. "/files/name-pronunciation.mp3" — your own recording, used instead of the browser voice
+  name_audio       : "/files/name-pronunciation.mp3" # e.g. "/files/name-pronunciation.mp3" — your own recording, used instead of the browser voice
   pronouns         : "he/him" # example: "he/him"
   bio              : "PhD Candidate, Deakin University | Lecturer (on study leave), DIU"
   location         : "Melbourne, Australia"
