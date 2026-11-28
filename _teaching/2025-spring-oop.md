@@ -2,9 +2,10 @@
 title: "Object-Oriented Programming Languages (0613-201) and Lab (0613-202)"
 collection: teaching
 short_title: "Object-Oriented Programming Languages"
+order: 1
 theory: "0613-201"
 lab: "0613-202"
-semesters: ["Fall 2024", "Spring 2025"]
+semesters: ["Fall 2024", "Spring 2025", "Summer 2025", "Fall 2025"]
 excerpt: "Encapsulation, inheritance, polymorphism and abstraction in Java, with a lab of projects and competitive programming."
 type: "Undergraduate course"
 permalink: /teaching/oop

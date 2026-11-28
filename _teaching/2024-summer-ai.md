@@ -2,6 +2,7 @@
 title: "Artificial Intelligence and Neural Networks (CSE-407) and Lab (CSE-408)"
 collection: teaching
 short_title: "Artificial Intelligence and Neural Networks"
+order: 6
 theory: "CSE-407"
 lab: "CSE-408"
 semesters: ["Summer 2024", "Fall 2024"]

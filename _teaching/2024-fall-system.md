@@ -2,6 +2,7 @@
 title: "System Analysis and Design (CSE-313)"
 collection: teaching
 short_title: "System Analysis and Design"
+order: 8
 theory: "CSE-313"
 semesters: ["Fall 2024"]
 excerpt: "The systems development life cycle, from requirements gathering and process modeling to design and implementation."

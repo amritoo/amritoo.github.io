@@ -15,7 +15,8 @@ author_profile: true
   <strong>Dhaka International University</strong>.
 </p>
 
-{% assign courses = site.teaching | sort: "date" | reverse %}
+{% include teaching-order.html %}
+{% assign courses = teaching_courses %}
 
 <div class="project-grid">
 {% for post in courses %}

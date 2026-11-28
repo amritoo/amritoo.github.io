@@ -2,6 +2,7 @@
 title: "Algorithm Design and Analysis (CSE-301) and Lab (CSE-302)"
 collection: teaching
 short_title: "Algorithm Design and Analysis"
+order: 9
 theory: "CSE-301"
 lab: "CSE-302"
 semesters: ["Summer 2024"]

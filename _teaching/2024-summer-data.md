@@ -2,6 +2,7 @@
 title: "Data and Telecommunication (EEE-301)"
 collection: teaching
 short_title: "Data and Telecommunication"
+order: 10
 theory: "EEE-301"
 semesters: ["Summer 2024"]
 excerpt: "Transmission fundamentals, encoding, multiplexing, data link control and switching networks."

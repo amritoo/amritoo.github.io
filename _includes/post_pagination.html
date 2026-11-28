@@ -1,14 +1,35 @@
 {% include base_path %}
 
-{% if page.previous or page.next %}
+{% assign prev_doc = page.previous %}
+{% assign next_doc = page.next %}
+
+{% comment %}
+  Course pages follow the Teaching page grid order (newest first)
+  instead of Jekyll's default oldest-first collection order.
+{% endcomment %}
+{% if page.collection == 'teaching' %}
+  {% include teaching-order.html %}
+  {% assign prev_doc = nil %}
+  {% assign next_doc = nil %}
+  {% for c in teaching_courses %}
+    {% if c.url == page.url %}
+      {% assign i_prev = forloop.index0 | minus: 1 %}
+      {% if i_prev >= 0 %}{% assign prev_doc = teaching_courses[i_prev] %}{% endif %}
+      {% assign next_doc = teaching_courses[forloop.index] %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if prev_doc or next_doc %}
   <nav class="pagination">
-    {% if page.previous %}
-      <a href="{{ base_path }}{{ page.previous.url }}" class="pagination--pager" title="{{ page.previous.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
+    {% if prev_doc %}
+      <a href="{{ base_path }}{{ prev_doc.url }}" class="pagination--pager" title="{{ prev_doc.short_title | default: prev_doc.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% endif %}
-    {% if page.next %}
-      <a href="{{ base_path }}{{ page.next.url }}" class="pagination--pager" title="{{ page.next.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
+    {% if next_doc %}
+      <a href="{{ base_path }}{{ next_doc.url }}" class="pagination--pager" title="{{ next_doc.short_title | default: next_doc.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}

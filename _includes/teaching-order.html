@@ -1,0 +1,5 @@
+{% comment %}
+  Single source of truth for course order, by each course's `order` field
+  (1 = most recently taught; ties broken alphabetically by title).
+  Used by the Teaching page grid and the Previous/Next buttons on course pages.
+{% endcomment %}{% assign teaching_courses = site.teaching | sort: "order" %}

@@ -2,6 +2,7 @@
 title: "Database Management Systems (CSE-307) and Lab (CSE-308)"
 collection: teaching
 short_title: "Database Management Systems"
+order: 7
 theory: "CSE-307"
 lab: "CSE-308"
 semesters: ["Fall 2024"]

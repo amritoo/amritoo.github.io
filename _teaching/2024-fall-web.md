@@ -2,6 +2,7 @@
 title: "E-Commerce & Web Engineering (CSE-409) and Lab (CSE-410)"
 collection: teaching
 short_title: "E-Commerce & Web Engineering"
+order: 4
 theory: "CSE-409"
 lab: "CSE-410"
 semesters: ["Fall 2024", "Spring 2025", "Summer 2025"]

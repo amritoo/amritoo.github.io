@@ -2,6 +2,7 @@
 title: "Digital Logic Design (0713-203) and Lab (0713-204)"
 collection: teaching
 short_title: "Digital Logic Design"
+order: 5
 theory: "0713-203"
 lab: "0713-204"
 semesters: ["Spring 2025"]
