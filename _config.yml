@@ -239,6 +239,8 @@ collections:
   project:
     output: true
     permalink: /:collection/:path/
+  blog:              # external posts (Hashnode); metadata only, shown on /blog/
+    output: false
   # portfolio:
   #   output: true
   #   permalink: /:collection/:path/

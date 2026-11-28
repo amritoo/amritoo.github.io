@@ -1,0 +1,48 @@
+---
+layout: archive
+title: "Blog Posts"
+permalink: /blog/
+author_profile: true
+---
+
+{% include base_path %}
+
+<!-- Posts are hosted on Hashnode; each file in _blog/ holds the metadata and
+     the external `link`. Cards reuse the .project-card styles in _sass/layout/_projects.scss. -->
+
+<p class="teaching-intro">
+  Tutorials and notes I have written, hosted on
+  <a href="https://amritoo.hashnode.dev/">Hashnode</a>.
+</p>
+
+{% assign posts = site.blog | sort: "date" | reverse %}
+
+<div class="project-grid">
+{% for post in posts %}
+  <article class="project-card" itemscope itemtype="http://schema.org/BlogPosting">
+    <div class="project-card__heading">
+      <h2 class="project-card__title" itemprop="headline">
+        <a href="{{ post.link }}" itemprop="url" target="_blank" rel="noopener">{{ post.title }}</a>
+      </h2>
+      <time class="project-card__year" datetime="{{ post.date | date_to_xmlschema }}" itemprop="datePublished">{{ post.date | date: "%B %-d, %Y" }}</time>
+    </div>
+
+    {% if post.excerpt %}
+      <p class="project-card__desc" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+
+    <div class="project-card__footer">
+      {% if post.tags %}
+        <ul class="project-card__stack" aria-label="Tags">
+          {% for t in post.tags %}<li>{{ t }}</li>{% endfor %}
+        </ul>
+      {% endif %}
+      <span class="project-card__gh" aria-hidden="true"><i class="fas fa-external-link-alt"></i></span>
+    </div>
+  </article>
+{% endfor %}
+</div>
+
+<p class="teaching-intro" style="margin-top: 1.5em;">
+  <a href="https://amritoo.hashnode.dev/">All posts on Hashnode &rarr;</a>
+</p>

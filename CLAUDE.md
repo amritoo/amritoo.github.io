@@ -21,6 +21,7 @@ After content changes, build and confirm there are no Liquid errors or broken in
 - `_publications/` – one file per paper; `category` must match a key in `publication_category` in `_config.yml` (`conferences`, `chapters`, `manuscripts`, `books`, `inpress`). BibTeX in `files/bibtex/`, slides in `files/slide/`.
 - `_teaching/` – one file per course; `date` controls ordering.
 - `_project/` – software projects shown on `/project/`.
+- `_blog/` – one file per Hashnode post (`title`, `date`, `link`, `tags`, `excerpt`); listed as cards on `/blog/` (`_pages/blog.html`), linking out. Not rendered as local pages.
 
 ## Conventions
 

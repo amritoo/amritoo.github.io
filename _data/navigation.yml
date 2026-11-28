@@ -27,8 +27,7 @@ main:
   #   url: /portfolio/
         
   - title: "Blog Posts"
-    url: https://amritoo.hashnode.dev/
-    # url: /year-archive/
+    url: /blog/
     
   - title: "CV"
     url: https://drive.google.com/file/d/16c51U0ZxA2gUrgLmRHrYXzfm2UyYTUEG/view?usp=sharing
