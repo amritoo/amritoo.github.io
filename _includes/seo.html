@@ -6,13 +6,25 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% comment %}
+  A page can set `seo_title` in its front matter to override the browser tab and
+  link-preview title (used as-is, without the " - site title" suffix), while
+  `title` still sets the visible page heading.
+{% endcomment %}
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+  {% assign share_title = page.seo_title %}
+{% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+  {% assign share_title = page.title %}
+{% else %}
+  {% assign share_title = site.title %}
 {% endif %}
 
 {% if seo_title %}
   {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
 {% endif %}
+{% assign share_title = share_title | markdownify | strip_html | strip_newlines | escape_once %}
 
 {% if site.url %}
   {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
@@ -41,20 +53,20 @@
 
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:title" content="{{ share_title }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if seo_description %}
   <meta property="og:description" name="description" content="{{ seo_description }}">
 {% endif %}
 
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+  <meta name="twitter:title" content="{{ share_title }}">
   <meta name="twitter:description" content="{{ seo_description }}">
   <meta name="twitter:url" content="{{ canonical_url }}">
 
@@ -112,14 +124,37 @@
   </script>
 {% endif %}
 
-{% if site.social %}
+{% comment %}
+  Homepage only: a ProfilePage / Person record so search engines connect every
+  spelling of the name (author.alternate_names in _config.yml) to this site and
+  to the profiles listed in sameAs.
+{% endcomment %}
+{% if page.url == "/" %}
+  {% assign person = site.author %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": {{ seo_url | append: "/" | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "name": {{ site.name | jsonify }},
+        "alternateName": {{ person.alternate_names | jsonify }},
+        "url": {{ seo_url | append: "/" | jsonify }}{% if person.avatar %},
+        "image": {{ person.avatar | prepend: "/images/" | prepend: seo_url | jsonify }}{% endif %}{% if person.job_title %},
+        "jobTitle": {{ person.job_title | jsonify }}{% endif %}{% if person.employer %},
+        "affiliation": { "@type": "CollegeOrUniversity", "name": {{ person.employer | jsonify }} }{% endif %}{% if person.alumni_of %},
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": {{ person.alumni_of | jsonify }} }{% endif %},
+        "description": {{ seo_description | jsonify }},
+        "sameAs": [
+          {% if person.uri %}{{ person.uri | jsonify }},{% endif %}
+          {% if person.googlescholar %}{{ person.googlescholar | jsonify }},{% endif %}
+          {% if person.orcid %}{{ person.orcid | jsonify }},{% endif %}
+          {% if person.linkedin %}{{ person.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }},{% endif %}
+          {% if person.github %}{{ person.github | prepend: "https://github.com/" | jsonify }},{% endif %}
+          "https://amritoo.hashnode.dev"
+        ]
+      }
     }
   </script>
 {% endif %}

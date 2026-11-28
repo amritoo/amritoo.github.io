@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "About"
+seo_title: "Amrito Tipu – PhD Candidate, Deakin University" # browser tab and link previews; `title` is the page heading
+description: "Amrito Tipu (Amrita Das Tipu, also written Amrito Das Tipu) is a PhD candidate in the School of Information Technology at Deakin University, researching neuro-symbolic AI, physiological signals, and interpretable machine learning." # search-result snippet and link-preview text
 author_profile: true
 redirect_from: 
   - /about/

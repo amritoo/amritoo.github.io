@@ -27,6 +27,15 @@ author:
   preferred_name   : "Amrito"
   name_spoken      : "Amrito Das Tipu" # read aloud by the browser when no recording is set
   name_audio       : "/files/name-pronunciation.mp3" # e.g. "/files/name-pronunciation.mp3" — your own recording, used instead of the browser voice
+  alternate_names  : # other spellings of the name, for search engines (structured data on the homepage)
+    - "Amrito Tipu"
+    - "Amrita Das Tipu"
+    - "Amrito Das Tipu"
+    - "Amrita Das (Amrito) Tipu"
+    - "Amrito D. Tipu"
+    - "A. D. Tipu"
+  job_title        : "PhD Candidate" # structured data on the homepage
+  alumni_of        : "Hajee Mohammad Danesh Science and Technology University" # structured data on the homepage
   pronouns         : "he/him" # example: "he/him"
   bio              : "PhD Candidate, Deakin University | Lecturer (on study leave), DIU"
   location         : "Melbourne, Australia"
