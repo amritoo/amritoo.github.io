@@ -49,7 +49,7 @@
 
     apply(getStored() || baseline());
 
-    // Follow live OS / browser changes while the visitor hasn't picked a theme
+    /* Follow live OS / browser changes while the visitor hasn't picked a theme */
     if (mql && !forced) {
       var onChange = function () { if (!getStored()) apply(baseline()); };
       if (mql.addEventListener) mql.addEventListener("change", onChange);
@@ -59,8 +59,8 @@
     function toggle(e) {
       if (e) {
         e.preventDefault();
-        // Stop the click reaching any other (e.g. stale cached) theme handler
-        // on the parent element, which would flip the theme straight back.
+        /* Stop the click reaching any other (e.g. stale cached) theme handler
+           on the parent element, which would flip the theme straight back. */
         e.stopPropagation();
       }
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
@@ -69,7 +69,7 @@
     }
 
     document.addEventListener("DOMContentLoaded", function () {
-      apply(root.getAttribute("data-theme"));  // sync the icon now that it exists
+      apply(root.getAttribute("data-theme"));  /* sync the icon now that it exists */
       var btn = document.getElementById("theme-toggle-btn");
       if (!btn) return;
       btn.addEventListener("click", toggle);
