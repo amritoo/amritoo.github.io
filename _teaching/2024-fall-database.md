@@ -1,6 +1,10 @@
 ---
 title: "Database Management Systems (CSE-307) and Lab (CSE-308)"
 collection: teaching
+short_title: "Database Management Systems"
+codes: ["CSE-307", "CSE-308"]
+semesters: ["Fall 2024"]
+excerpt: "Data models, relational algebra, normalization and transaction processing, with a hands-on SQL lab."
 type: "Undergraduate course"
 permalink: /teaching/database
 venue: "Dhaka International University, Department of CSE"

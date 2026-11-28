@@ -1,6 +1,10 @@
 ---
 title: "Algorithm Design and Analysis (CSE-301) and Lab (CSE-302)"
 collection: teaching
+short_title: "Algorithm Design and Analysis"
+codes: ["CSE-301", "CSE-302"]
+semesters: ["Summer 2024"]
+excerpt: "Divide-and-conquer, dynamic programming, greedy and graph algorithms, with rigorous complexity analysis."
 type: "Undergraduate course"
 permalink: /teaching/algorithm
 venue: "Dhaka International University, Department of CSE"

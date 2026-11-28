@@ -1,0 +1,32 @@
+/* ==========================================================================
+   TEACHING CARDS (used on the Teaching page)
+   Builds on the .project-card styles in _projects.scss.
+   ========================================================================== */
+
+.teaching-intro {
+  margin: 0 0 0.5em;
+  font-size: 0.9em;
+  color: var(--global-text-color-light);
+}
+
+.teaching-card__codes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin-top: 0.3em;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--global-text-color-light);
+}
+
+/* Small filled badge marking courses with a lab component */
+.teaching-card__lab {
+  padding: 0 0.5em;
+  font-size: 0.9em;
+  line-height: 1.6;
+  color: #fff;
+  background-color: var(--global-base-color);
+  border-radius: 4px;
+}

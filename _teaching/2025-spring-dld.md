@@ -1,6 +1,10 @@
 ---
 title: "Digital Logic Design (0713-203) and Lab (0713-204)"
 collection: teaching
+short_title: "Digital Logic Design"
+codes: ["0713-203", "0713-204"]
+semesters: ["Spring 2025"]
+excerpt: "Boolean algebra, combinational and sequential circuits, logic families and memory devices, with a hardware lab."
 type: "Undergraduate course"
 permalink: /teaching/digital-logic-design
 venue: "Dhaka International University, Department of CSE"

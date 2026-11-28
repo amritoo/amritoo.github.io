@@ -1,6 +1,10 @@
 ---
 title: "Artificial Intelligence and Neural Networks (CSE-407) and Lab (CSE-408)"
 collection: teaching
+short_title: "Artificial Intelligence and Neural Networks"
+codes: ["CSE-407", "CSE-408"]
+semesters: ["Summer 2024", "Fall 2024"]
+excerpt: "Knowledge representation, expert systems, pattern recognition and neural networks, with a machine learning lab."
 type: "Undergraduate course"
 permalink: /teaching/artificial-intelligence
 venue: "Dhaka International University, Department of CSE"

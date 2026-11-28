@@ -1,6 +1,10 @@
 ---
 title: "Software Engineering (0613-303)"
 collection: teaching
+short_title: "Software Engineering"
+codes: ["0613-303"]
+semesters: ["Spring 2025"]
+excerpt: "An outcome-based course on systems analysis, project management, modeling and modern software engineering practice."
 type: "Undergraduate course"
 permalink: /teaching/software-engineering
 venue: "Dhaka International University, Department of CSE"

@@ -7,6 +7,41 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+<!-- Cards reuse the .project-card styles in _sass/layout/_projects.scss;
+     teaching-only tweaks live in _sass/layout/_teaching.scss. -->
+
+<p class="teaching-intro">
+  Undergraduate courses I taught as a Lecturer in the Department of Computer Science and Engineering,
+  <strong>Dhaka International University</strong>.
+</p>
+
+{% assign courses = site.teaching | sort: "date" | reverse %}
+
+<div class="project-grid">
+{% for post in courses %}
+  <article class="project-card teaching-card" itemscope itemtype="http://schema.org/Course">
+    <div class="project-card__heading">
+      <h2 class="project-card__title" itemprop="name">
+        <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.short_title | default: post.title }}</a>
+      </h2>
+      {% if post.codes %}
+        <span class="teaching-card__codes" itemprop="courseCode">
+          {{ post.codes | join: " · " }}{% if post.codes.size > 1 %}<span class="teaching-card__lab">Lab</span>{% endif %}
+        </span>
+      {% endif %}
+    </div>
+
+    {% if post.excerpt %}
+      <p class="project-card__desc" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    {% endif %}
+
+    {% if post.semesters %}
+      <div class="project-card__footer">
+        <ul class="project-card__stack" aria-label="Semesters taught">
+          {% for s in post.semesters %}<li>{{ s }}</li>{% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+  </article>
 {% endfor %}
+</div>

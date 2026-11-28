@@ -1,6 +1,10 @@
 ---
 title: "E-Commerce & Web Engineering (CSE-409) and Lab (CSE-410)"
 collection: teaching
+short_title: "E-Commerce & Web Engineering"
+codes: ["CSE-409", "CSE-410"]
+semesters: ["Fall 2024", "Spring 2025", "Summer 2025"]
+excerpt: "E-commerce and m-commerce foundations, with a lab building full-stack web apps in HTML, CSS, JavaScript, PHP and MySQL."
 type: "Undergraduate course"
 permalink: /teaching/web-engineering
 venue: "Dhaka International University, Department of CSE"

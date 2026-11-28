@@ -1,6 +1,10 @@
 ---
 title: "Data and Telecommunication (EEE-301)"
 collection: teaching
+short_title: "Data and Telecommunication"
+codes: ["EEE-301"]
+semesters: ["Summer 2024"]
+excerpt: "Transmission fundamentals, encoding, multiplexing, data link control and switching networks."
 type: "Undergraduate course"
 permalink: /teaching/data-telecommunication
 venue: "Dhaka International University, Department of CSE"
