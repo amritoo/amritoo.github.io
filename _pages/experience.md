@@ -123,6 +123,7 @@ Education
 ------
 
 - **Major:** Computer Science and Engineering
+- **Thesis Title:** A Study of Bengali to English Forward and Backward Machine Transliteration Approaches Using Context-Based Feature Selection and Encoding Techniques
 - **Academic Year:** 2018 - 2021
 - **Total Credits:** 154.75
 - **Result Publication Date:** November 29, 2023

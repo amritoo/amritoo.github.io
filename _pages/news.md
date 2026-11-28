@@ -7,7 +7,7 @@ author_profile: true
 All announcements, listed in reverse chronological order.
 
 - **2026-11-20** Received the *School of Information Technology Award for Top 10 Presentation* at the Future State Forum 2026, the annual HDR conference of the School of Information Technology at Deakin University.
-- **2026-06-18** Successfully completed my PhD Confirmation of Candidature milestone at Deakin University.
+- **2026-06-18** Successfully completed my PhD *Confirmation of Candidature* milestone at Deakin University.
 - **2025-09-18** Commenced my PhD in the School of Information Technology at Deakin University, Melbourne Burwood Campus, Victoria, Australia.
 - **2025-07-20** Began study leave from my *Lecturer* position at Dhaka International University to pursue doctoral studies.
 - **2025-07-18** Concluded my term as *Batch Counselor* in the Department of Computer Science and Engineering at Dhaka International University.
