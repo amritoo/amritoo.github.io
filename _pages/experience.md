@@ -136,7 +136,7 @@ IoT-based biometric attendance system, supervised by Dr. Md. Arshad Ali.
 </div>
 
 
-<!-- ==========================================================================
+{% comment %}==========================================================================
      PREVIOUS DETAILED VERSION (not rendered; kept for reference)
      ==========================================================================
 
@@ -291,4 +291,4 @@ I joined Programmers' Arena as a general member early in my undergraduate studie
 </div>
 
 </div>
--->
+{% endcomment %}
