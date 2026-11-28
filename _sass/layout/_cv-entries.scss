@@ -9,11 +9,14 @@ $cv-logo-size-sm: 40px;
 
   /* Section heading, e.g. "Education", "Professional Experience" */
   h2.cv-section {
-    margin: 2.75em 0 1.25em;
-    padding: 0 0 0.4em 0.65em;
-    font-size: $type-size-3;
-    border-bottom: 2px solid var(--global-border-color);
-    border-left: 4px solid var(--global-base-color);
+    margin: 3em 0 1.5em;
+    padding: 0 0 0.6em;
+    font-size: 0.85em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--global-text-color-light);
+    border-bottom: 1px solid var(--global-border-color);
     line-height: 1.2;
 
     &:first-child {
@@ -25,7 +28,8 @@ $cv-logo-size-sm: 40px;
      below this logo down to the next entry's logo. */
   .cv-entry {
     position: relative;
-    padding: 0 0 2.25em calc(#{$cv-logo-size} + 1.1em);
+    padding: 0 0 2.5em calc(#{$cv-logo-size} + 1.1em);
+    font-size: 0.94em;
 
     &::before {
       content: "";
@@ -53,6 +57,10 @@ $cv-logo-size-sm: 40px;
 
     ul {
       margin-top: 0.4em;
+    }
+
+    li {
+      margin-bottom: 0.2em;
     }
   }
 
@@ -87,25 +95,25 @@ $cv-logo-size-sm: 40px;
   }
 
   .cv-entry-title {
-    font-size: $type-size-4;
-    font-weight: 700;
+    font-size: 1.12em;
+    font-weight: 600;
+    letter-spacing: -0.01em;
     line-height: 1.3;
     color: var(--global-heading-color);
   }
 
+  /* Date as plain muted text, aligned right of the title */
   .cv-entry-date {
-    padding: 0.1em 0.7em;
-    font-size: 0.72em;
-    font-weight: 600;
+    font-size: 0.85em;
+    font-weight: 500;
     line-height: 1.6;
     white-space: nowrap;
-    color: var(--global-base-color);
-    border: 1px solid var(--global-base-color);
-    border-radius: 999px;
+    color: var(--global-text-color-light);
+    font-variant-numeric: tabular-nums;
   }
 
   p.cv-entry-org {
-    margin: 0.2em 0 0.8em;
+    margin: 0.1em 0 0.6em;
     font-size: 0.9em;
     color: var(--global-text-color-light);
   }
